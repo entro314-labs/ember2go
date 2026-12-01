@@ -22,7 +22,7 @@ GCFLAGS=-l=4 -B -C
 # PGO profile location
 PGO_PROFILE=default.pgo
 
-.PHONY: all clean build build-optimized build-universal install-deps profile-build benchmark test
+.PHONY: all clean build build-optimized build-universal install-deps profile-build benchmark
 
 # Default build (ARM64 optimized)
 all: build-optimized
@@ -112,11 +112,6 @@ install-deps:
 		exit 1; \
 	fi
 
-# Run tests
-test:
-	@echo "Running tests..."
-	go test -v ./...
-
 # Clean build artifacts
 clean:
 	@echo "Cleaning build artifacts..."
@@ -166,7 +161,6 @@ help:
 	@echo "  profile          Generate PGO profile"
 	@echo "  benchmark        Run performance benchmarks"
 	@echo "  install-deps     Install dependencies"
-	@echo "  test             Run tests"
 	@echo "  install          Install to system"
 	@echo "  clean            Clean build artifacts"
 	@echo "  info             Show build information"

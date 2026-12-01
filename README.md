@@ -243,11 +243,6 @@ ember2go/
 go build -o ember2go ./cmd/ember2go
 ```
 
-### Test
-```bash
-go test ./...
-```
-
 ### Cross-Compile
 ```bash
 # Intel Macs
